@@ -149,7 +149,7 @@ npx --yes vercel --prod --yes
 ## ✦ Authors & Attribution
 
 - **PRAVAH Algorithm & Research**: Sachin Nair & research team
-- **3D WebGL Simulation & Cloud Deployment**: [Naman Kashyap](https://github.com/temp-pie1207)
+- **3D WebGL Simulation & Cloud Deployment**: [Naman](https://github.com/temp-pie1207)
   - Portfolio: [naman-portfolio-theta.vercel.app](https://naman-portfolio-theta.vercel.app)
   - LeetCode: [Naman_1207](https://leetcode.com/u/Naman_1207/)
   - Email: [namankashyap484@gmail.com](mailto:namankashyap484@gmail.com)
